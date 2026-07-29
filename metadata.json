@@ -1,0 +1,6 @@
+{
+  "name": "BHEL Haridwar Inventory Management",
+  "description": "Enterprise-grade Inventory Management System for BHEL Haridwar featuring Matcode Master, SRV and SIV workflows with RBAC, analytics, reports, and predictive forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
